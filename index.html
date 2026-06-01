@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="overlay">
+      <h1>🌱 Agro Forte</h1>
+
+      <p>
+        Construindo um futuro sustentável através da tecnologia,
+        inovação no campo e preservação ambiental.
+      </p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#tecnologia">Tecnologia</a>
+    <a href="#game">Farm Simulator</a>
+  </nav>
+
+  <section id="sobre">
+
+    <h2>🌎 Agro Sustentável</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🚜 Tecnologia</h3>
+
+        <p>
+          Drones, sensores e máquinas inteligentes ajudam o campo
+          a produzir mais e preservar recursos naturais.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌿 Sustentabilidade</h3>
+
+        <p>
+          A agricultura sustentável reduz desperdícios e protege
+          o meio ambiente.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>☀️ Energia Limpa</h3>
+
+        <p>
+          Fazendas modernas utilizam energia renovável
+          para diminuir impactos ambientais.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="tecnologia">
+
+    <h2>💡 Futuro do Agro</h2>
+
+    <div class="info-box">
+
+      <p>
+        O futuro do agronegócio depende da união entre tecnologia,
+        sustentabilidade e preservação ambiental.
+        Sistemas inteligentes aumentam a produtividade e garantem
+        um futuro melhor para as próximas gerações.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section id="game">
+
+    <h2>🎮 Farm Simulator</h2>
+
+    <div class="game-container">
+
+      <div class="stats">
+
+        <div class="stat">
+          💰 Dinheiro
+          <h3>R$ <span id="money">100</span></h3>
+        </div>
+
+        <div class="stat">
+          ⭐ Nível
+          <h3><span id="level">1</span></h3>
+        </div>
+
+        <div class="stat">
+          XP
+          <h3><span id="xp">0</span></h3>
+        </div>
+
+      </div>
+
+      <h3>🌱 Plantações</h3>
+
+      <div class="buttons">
+
+        <button onclick="selectSeed('Milho',20,50,5000)">
+          🌽 Milho
+        </button>
+
+        <button onclick="selectSeed('Tomate',30,80,7000)">
+          🍅 Tomate
+        </button>
+
+        <button onclick="selectSeed('Trigo',15,35,4000)">
+          🌾 Trigo
+        </button>
+
+        <button onclick="selectSeed('Cenoura',25,60,6000)">
+          🥕 Cenoura
+        </button>
+
+        <button onclick="selectSeed('Batata',35,90,8000)">
+          🥔 Batata
+        </button>
+
+        <button onclick="selectSeed('Morango',40,120,10000)">
+          🍓 Morango
+        </button>
+
+        <button onclick="selectSeed('Soja',45,130,11000)">
+          🌱 Soja
+        </button>
+
+        <button onclick="selectSeed('Alface',20,55,5000)">
+          🥬 Alface
+        </button>
+
+      </div>
+
+      <div class="farm-grid" id="farm"></div>
+
+      <h3 class="animals-title">🐄 Animais</h3>
+
+      <div class="animals">
+
+        <div class="animal-card">
+          <h4>🐔 Galinha</h4>
+
+          <button onclick="buyAnimal('Galinha',50,120)">
+            Comprar
+          </button>
+        </div>
+
+        <div class="animal-card">
+          <h4>🐄 Vaca</h4>
+
+          <button onclick="buyAnimal('Vaca',100,250)">
+            Comprar
+          </button>
+        </div>
+
+        <div class="animal-card">
+          <h4>🐑 Ovelha</h4>
+
+          <button onclick="buyAnimal('Ovelha',80,180)">
+            Comprar
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    🌱 Agro Forte © 2026
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
